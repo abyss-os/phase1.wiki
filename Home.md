@@ -1,3 +1,3 @@
-# Welcome to the Abyss OS wiki.
+# Welcome to the Abyss OS wiki
 
 * [Platform status](platforms)
