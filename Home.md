@@ -1,7 +1,3 @@
-Platform status:
+# Welcome to the Abyss OS wiki.
 
-* x86_64: self hosting, userland, kernel
-* aarch64: self hosting, userland
-* mips64: self hosting, userland
-* ppc64le: not self hosting
-* riscv64: not self hosting
+* [Platform status](platforms)
