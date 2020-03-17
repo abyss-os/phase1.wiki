@@ -8,6 +8,6 @@ Platforms are grouped in tiers:
 |---------|------|--------------------|--------------------|------|--------------------|--------------------|---------|---------|
 | x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
 | aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: | ❌ 
-| ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: | ❌  |
-| riscv64 | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: | ❌  |
+| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: | :x:  |
+| riscv64 | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: | :x:  |
