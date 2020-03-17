@@ -4,10 +4,10 @@ Platforms are grouped in tiers:
 * **Tier 2**: mostly supported, some exceptions may be allowed for lack of packages
 * **Tier 3**: you're on your own, best effort attempt at making it bootable but it will likely require some work
 
-| Arch    | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Builder |
-|---------|------|--------------------|--------------------|------|--------------------|--------------------|---------|
-| x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: |
-| ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: |
-| riscv64 | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: |
+| Arch    | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Builder | Kernel |
+|---------|------|--------------------|--------------------|------|--------------------|--------------------|---------|---------|
+| x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: | ❌ 
+| ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: | ❌  |
+| riscv64 | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x: | ❌  |
