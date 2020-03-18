@@ -1,8 +1,8 @@
 # Platform status
 Platforms are grouped in tiers:
-* **Tier 1**: fully supported and all packages are available (no exceptions)
-* **Tier 2**: mostly supported, some exceptions may be allowed for missing packages
-* **Tier 3**: you're on your own, best effort attempt at making it bootable but it will likely require some work
+* **Tier 1**: fully supported and all packages are available (no exceptions) - has fast, reliable builders available
+* **Tier 2**: mostly supported, some exceptions may be allowed for missing packages - has intermittent or personal builders
+* **Tier 3**: you're on your own, best effort attempt at making it bootable but it will likely require some work - no builders
 
 | Arch    | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Builder            | Kernel |
 |---------|------|--------------------|--------------------|------|--------------------|--------------------|--------------------|--------|
@@ -10,6 +10,6 @@ Platforms are grouped in tiers:
 | aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:    |
 | mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :x:                | :x:    |
 | ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x:                | :x:    |
-| riscv64 | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x:                | :x:    |
+| riscv64 | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:    |
 
 For those platforms missing builders, packages are not built and will likely require significant work to bring them back to a working state
