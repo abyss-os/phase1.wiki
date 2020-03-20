@@ -1,5 +1,5 @@
 # Licenses
-As a project goal, we'd like to avoid as much GPL in the basic operation/core of the OS, to this end, here is a list of such packages.
+As a project goal, we'd like to avoid as much GPL in the basic operation/core of the OS as possible, to this end here is a list of such packages.
 
 | Package | License | Description | Alternatives? | Notes |
 |---------|---------|-------------|---------------|-------|
