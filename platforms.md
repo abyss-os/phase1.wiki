@@ -6,9 +6,9 @@ Platforms are grouped in tiers:
 
 | Arch    | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Builder            | Kernel |
 |---------|------|--------------------|--------------------|------|--------------------|--------------------|--------------------|--------|
-| x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:    |
+| x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:    |
-| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark:                | :x:    |
+| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark:                | :heavy_check_mark:  |
 | ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x:                | :x:    |
 | riscv64 | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark:*| :x:                | :x:    |
 
