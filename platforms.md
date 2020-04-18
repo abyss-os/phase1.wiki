@@ -4,13 +4,13 @@ Platforms are grouped in tiers:
 * **Tier 2**: mostly supported, some exceptions may be allowed for missing packages - has intermittent or personal builders
 * **Tier 3**: you're on your own, best effort attempt at making it bootable but it will likely require some work - no builders
 
-| Arch    | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Builder            | Kernel |
-|---------|------|--------------------|--------------------|------|--------------------|--------------------|--------------------|--------|
-| x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:    |
-| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark:                | :heavy_check_mark:  |
-| ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x:                | :x:    |
-| riscv64 | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark:*| :x:                | :x:    |
+| Arch    | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Builder            | Kernel | Bootloader |
+|---------|------|--------------------|--------------------|------|--------------------|--------------------|--------------------|--------|--------|
+| x86_64  | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| aarch64 | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: |
+| mips64  | 2    | :x:                | :x:                | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark:                | :heavy_check_mark:  | :x: |
+| ppc64le | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x:                | :x:    | :x: |
+| riscv64 | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark:*| :x:                | :x:    | :x: |
 
 * Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc
 
