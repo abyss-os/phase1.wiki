@@ -7,7 +7,7 @@ Platforms are grouped in tiers:
 | Arch      | Tier | RELRO              | PIE                | LLVM | LLD                | Self Hosting       | Kernel*            | Bootloader         |
 |-----------|------|--------------------|--------------------|------|--------------------|--------------------|--------------------|--------------------|
 | x86_64    | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| aarch64   | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark: |
+| aarch64   | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | mips64    | 2    | :heavy_check_mark: | :heavy_check_mark: | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: | N/A                |
 | mips64el  | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :x:                | :heavy_check_mark: | :x:                | N/A                |
 | riscv64   | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
