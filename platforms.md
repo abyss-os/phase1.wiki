@@ -15,7 +15,6 @@ Platforms are grouped in tiers:
 
 * [**mips64el**] WIP, qemu emul
 * [**riscv64**] Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc, qemu emul
-* [**ppc64le**] Not currently being worked on
 
 For those platforms missing builders, packages are not built and will likely require significant work to bring them back to a working state.
 Also see: [builders](builders)
