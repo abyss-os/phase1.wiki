@@ -11,7 +11,7 @@ Platforms are grouped in tiers:
 | mips64    | 2    | :heavy_check_mark: | :heavy_check_mark: | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: | N/A                |
 | mips64el  | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :x:                | :heavy_check_mark: | :x:                | N/A                |
 | riscv64   | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| ppc64le   | 3    | :x:                | :x:                | 10   | :x:                | :x:                | :x:                | :x:                |
+| ppc64le   | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
 
 * [**mips64el**] WIP, qemu emul
 * [**riscv64**] Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc, qemu emul
