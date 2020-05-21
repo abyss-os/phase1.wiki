@@ -14,7 +14,7 @@ Platforms are grouped in tiers:
 | powerpc64le | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
 
 * [**mips64el**] WIP, qemu emul
-* [**riscv64**][**powerpc64le**] Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc, qemu emul
+* [**riscv64**][**powerpc64le**] Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc
 
 * *Kernel* means one is buildable, not that it is bootable on real hardware.
 
