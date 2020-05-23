@@ -7,3 +7,4 @@
 | powerpc64le | VM       | POWER9      | OSUOSL         | Developers only | jwh        |
 | mips64el    | n/a      | n/a         | n/a            |                 |            |
 | s390x       | n/a      | n/a         | n/a            |                 |            |
+| riscv64     | n/a      | n/a         | n/a            |                 |            |
