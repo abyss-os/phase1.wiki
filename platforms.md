@@ -11,11 +11,11 @@ Platforms are grouped in tiers:
 | mips64      | 2    | :heavy_check_mark: | :heavy_check_mark: | 10   | :x:                | :heavy_check_mark: | :heavy_check_mark: | N/A                |
 | mips64el    | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :x:                | :heavy_check_mark: | :x:                | N/A                |
 | riscv64     | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| powerpc64le | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| s390x       | 3    | :x:                | :x:                | n/a  | :x:                | :x:                | :x:                | :x:                |
+| ppc64le     | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
+| s390x       | 3    | :x:                | :x:                | n/a  | :x:                | :x:                | :x:                | :X:                |
 
 * [**mips64el**] WIP, qemu emul
-* [**riscv64**][**powerpc64le**] Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc
+* [**riscv64**][**ppc64le**] Clang currently crashes building musl, so although everything else is llvm built, musl remains built by gcc
 * [**s390x**] E_NOTIME
 
 * *Kernel* means one is buildable, not that it is bootable on real hardware.
