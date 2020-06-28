@@ -9,8 +9,8 @@ Platforms are grouped in tiers:
 | x86_64      | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | aarch64     | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | ppc64le     | 1    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| mips64      | 2    | :heavy_check_mark: | :heavy_check_mark: | 11   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | N/A                |
-| mips64el    | 3    | :heavy_check_mark: | :heavy_check_mark: | 11   | :heavy_check_mark: | :heavy_check_mark: | :x:                | N/A                |
+| mips64      | 2    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | N/A                |
+| mips64el    | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | N/A                |
 | riscv64     | 3    | :heavy_check_mark: | :heavy_check_mark: | 10   | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
 | s390x       | 3    | :x:                | :x:                | n/a  | :x:                | :x:                | :x:                | :X:                |
 
